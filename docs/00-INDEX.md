@@ -6,7 +6,7 @@
 **Target Platform:** Odoo 19  
 **Audience:** Junior → Senior Full-Stack Odoo Developers  
 **Version:** 1.0.0  
-**Date:** June 18, 2026  
+**Date:** June 08, 2026  
 
 ---
 
